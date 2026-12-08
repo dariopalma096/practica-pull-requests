@@ -1,6 +1,3 @@
-\# Tecnologías del proyecto
+Tecnologías del proyecto
 
-
-
-Framework principal: Spring Boot
-
+Frameworks seleccionados: Laravel y Spring Boot.
