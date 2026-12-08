@@ -2,5 +2,5 @@
 
 
 
-Framework principal: Pendiente de selección.
+Framework principal: Spring Boot
 
